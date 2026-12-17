@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photo Metadata | Hatty Privacy Lab</title>
+<link rel="stylesheet" href="./photo-metadata.css">
+<script defer src="./photo-metadata.js"></script>
+</head>
+<body><main>
+<a class="crumb" href="../index.html#ecosystem">← Learn With Hatty</a>
+<p class="kicker">HATTY PRIVACY LAB / EXPERIMENT 01</p>
+<h1>What does a photo <em>carry?</em></h1>
+<p class="intro">A JPEG can carry a camera name, a capture date, or location hidden behind the picture. Inspect what this demo recognizes, then make a new copy without the original metadata.</p>
+<div class="controls">
+<button id="sample">Try the sample photo</button>
+<label class="file">Choose a JPEG<input id="file" type="file" accept=".jpg,.jpeg,image/jpeg"></label>
+</div>
+<p class="hint">JPEG only, up to 15 MB. Nothing is uploaded by this page.</p>
+<p id="status" role="status" aria-live="polite">Choose the sample or a file to start.</p>
+<div class="grid">
+<section class="card"><h2>1. Inspect</h2><img id="original" hidden alt="Selected photo preview"><dl id="source-meta"><dt>Source</dt><dd>No photo selected.</dd></dl></section>
+<section class="card"><h2>2. Make a cleaner copy</h2><p>The Lab redraws the pixels into a new JPEG. This doesn’t remove identifying details visible in the picture, and the new file is recompressed.</p><button id="clean" disabled>Remove original metadata</button><dl id="result-meta"></dl><a id="download" class="download" hidden download="hatty-clean-copy.jpg">Download clean copy</a></section>
+</div>
+<details><summary>What do these results mean?</summary><p>“GPS tags found” means the EXIF contains a GPS directory. This demo reports presence without showing coordinates. “Not detected” does not mean a picture is anonymous: check the pixels, filename, and the service where you post it. This is a JPEG demo, not an all-format privacy audit.</p></details>
+<footer>Made by HattyHats · This experiment runs in your browser.</footer>
+</main></body></html>
