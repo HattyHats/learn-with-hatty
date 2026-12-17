@@ -1,0 +1,19 @@
+.hatty-network-intro{max-width:64ch;color:#aeb3cf;line-height:1.6;margin:14px 0 24px}
+.hatty-journeys{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:12px;margin:0 0 24px}
+.hatty-journey{background:#101022;border:1px solid #292843;padding:16px;border-radius:14px;color:#eeeefc;text-decoration:none!important;line-height:1.45;min-height:92px}
+.hatty-journey strong{display:block;color:#e4d8ff;font-size:1rem;margin-bottom:5px}
+.hatty-journey span{display:block;color:#aaaec8;font-size:.88rem}
+.hatty-journey:hover{border-color:#ab8bfa;background:#181631}
+.hatty-network-filter{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.hatty-network-filter button{min-height:44px;padding:6px 14px;border:1px solid #50486f;border-radius:999px;color:#e2ddf0;background:#111025;font:inherit}
+.hatty-network-filter button[aria-pressed=true]{background:#ccb8ff;color:#181127;border-color:#ccb8ff;font-weight:700}
+.hatty-network-filter button:focus-visible,.hatty-journey:focus-visible{outline:2px solid #d2baff;outline-offset:3px}
+.hatty-network-count{font-size:.85rem;color:#abb1cf;margin:0 0 14px}
+.ecosystem-grid [hidden],.hatty-network-filter[hidden]{display:none!important}
+.hatty-workflows{display:grid;gap:16px;margin:28px 0 0}
+.hatty-workflow{border-left:2px solid #8b6bc7;padding:10px 14px;color:#b8bdd2;line-height:1.55;scroll-margin-top:110px}
+.hatty-workflow h3{margin:0 0 9px;color:#e6dcfc}
+.hatty-workflow ol{padding-left:20px;margin:8px 0}
+.hatty-workflow li+li{margin-top:7px}
+.hatty-workflow a{color:#dbc7ff;text-decoration:underline;text-underline-offset:3px}
+#ecosystem{scroll-margin-top:85px}

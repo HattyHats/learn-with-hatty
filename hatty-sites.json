@@ -1,0 +1,10 @@
+[
+  {"id":"hub","name":"Learn With Hatty","url":"https://earnwithhatty.com/","category":"Learn","icon":"✦","description":"Plain-English articles and videos on crypto, AI, and digital privacy."},
+  {"id":"news","name":"Hatty’s News","url":"https://hattynews.org/","category":"Learn","icon":"📰","description":"Follow crypto, world, and technology news, compare coverage, and check the charts."},
+  {"id":"tokens","name":"Token-Tokens","url":"https://token-tokens.org/","category":"Learn","icon":"📈","description":"Explore crypto charts and practice with a simulated portfolio."},
+  {"id":"focus","name":"Hatty Focus","url":"https://hattyfocus.org/","category":"Create","icon":"📷","description":"Edit photos, cut out backgrounds, and make thumbnails in your browser."},
+  {"id":"gif","name":"Hatty’s GIF Maker","url":"https://hattygifmaker.org/","category":"Create","icon":"🎞️","description":"Turn a short clip or a set of images into a GIF."},
+  {"id":"quick","name":"Quick-Pad","url":"https://quickpad.org/","category":"Share","icon":"📝","description":"Write and collaborate in a browser scratchpad with Markdown support."},
+  {"id":"local","name":"Local-Cast","url":"https://local-cast.org/","category":"Share","icon":"📡","description":"Send or receive files between devices using a room code or link."},
+  {"id":"universe","name":"Hatty’s Universe","url":"https://hattyuniverse.org/","category":"Explore","icon":"🌌","description":"Fly through the HattyHats galaxy and discover projects along the way."}
+]

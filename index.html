@@ -1324,6 +1324,8 @@ mark.search-highlight {
 }
 
 </style>
+<link rel="stylesheet" href="./hatty-ecosystem.css">
+<script defer src="./hatty-ecosystem.js"></script>
 </head>
 <body>
 <div id="readingProgress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Reading progress"></div>
@@ -1387,13 +1389,15 @@ mark.search-highlight {
 <a href="mailto:hattyhatss@yahoo.com">Contact</a>
 <span class="mobile-nav-label" style="margin-top:6px;">Network Sites</span>
 </div>
-<a href="https://hattynews.org/" target="_blank" rel="noopener">Hattys News</a>
+<!-- NETWORK MENU START -->
+<a href="https://hattynews.org/" target="_blank" rel="noopener">Hatty’s News</a>
+<a href="https://token-tokens.org/" target="_blank" rel="noopener">Token-Tokens</a>
+<a href="https://hattyfocus.org/" target="_blank" rel="noopener">Hatty Focus</a>
+<a href="https://hattygifmaker.org/" target="_blank" rel="noopener">Hatty’s GIF Maker</a>
 <a href="https://quickpad.org/" target="_blank" rel="noopener">Quick-Pad</a>
 <a href="https://local-cast.org/" target="_blank" rel="noopener">Local-Cast</a>
-<a href="https://hattyfocus.org/" target="_blank" rel="noopener">Hatty Focus</a>
-<a href="https://hattygifmaker.org/" target="_blank" rel="noopener">Hatty Gif Maker</a>
-<a href="https://hattyuniverse.org/" target="_blank" rel="noopener">Hattys Universe</a>
-<a href="https://token-tokens.org/" target="_blank" rel="noopener">Token-Tokens</a>
+<a href="https://hattyuniverse.org/" target="_blank" rel="noopener">Hatty’s Universe</a>
+<!-- NETWORK MENU END -->
 </div>
 </div>
 </nav>
@@ -2639,103 +2643,78 @@ mark.search-highlight {
 <!-- APPS & TOOLS ECOSYSTEM -->
 <div style="background:linear-gradient(180deg,#060612,#04040a);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
 <div class="ecosystem-section" id="ecosystem">
-  <span class="section-label">Interactive Ecosystem</span>
-  <div class="section-title-row">
-    <h2 class="section-title">Hatty's Apps &amp; Tools</h2>
-    <span class="ecosystem-subtitle">7 custom-built web apps, privacy utilities, and interactive media tools.</span>
+  <span class="section-label">Built by HattyHats</span>
+  <h2 class="section-title">Find a Hatty tool</h2>
+  <p class="hatty-network-intro">Learn something, make something, or share it. Start with a guided walkthrough or jump straight to the tool you need.</p>
+  <div class="hatty-journeys">
+    <a class="hatty-journey" href="#cardano-walkthrough"><strong>Follow a Cardano story</strong><span>Go from the headline to the chart and the plain-English explainer.</span></a>
+    <a class="hatty-journey" href="#creator-walkthrough"><strong>Make a GIF and thumbnail</strong><span>Turn a short clip and a still into a matching pair.</span></a>
+    <a class="hatty-journey" href="./labs/photo-metadata.html"><strong>Try the Privacy Lab</strong><span>See what a JPEG can carry, then make a cleaner copy.</span></a>
   </div>
-
+  <div class="hatty-network-filter" role="group" aria-label="Filter tools by activity" hidden>
+    <button type="button" data-hatty-filter="All" aria-pressed="true">All</button>
+    <button type="button" data-hatty-filter="Learn" aria-pressed="false">Learn</button>
+    <button type="button" data-hatty-filter="Create" aria-pressed="false">Create</button>
+    <button type="button" data-hatty-filter="Share" aria-pressed="false">Share</button>
+    <button type="button" data-hatty-filter="Explore" aria-pressed="false">Explore</button>
+  </div>
+  <p id="hatty-network-count" class="hatty-network-count" role="status">7 tools shown</p>
   <div class="ecosystem-grid">
-    <!-- Hattys News -->
-    <div class="app-card reveal">
-      <div class="app-card-top">
-        <div class="app-icon-wrap">📰</div>
-        <span class="app-tag">News Feed</span>
-      </div>
-      <h3>Hattys News</h3>
-      <p>Curated tech, censorship-resistance, and decentralized web intelligence feed cutting through the mainstream media noise.</p>
-      <a class="app-link-btn" href="https://hattynews.org/" target="_blank" rel="noopener">
-        <span>Launch Hattys News</span><span class="arrow">↗</span>
-      </a>
-    </div>
-
-    <!-- Quick-Pad -->
-    <div class="app-card reveal">
-      <div class="app-card-top">
-        <div class="app-icon-wrap">📝</div>
-        <span class="app-tag app-tag-prod">Productivity</span>
-      </div>
-      <h3>Quick-Pad</h3>
-      <p>A fast, minimalist in-browser scratchpad and markdown editor for instant thoughts, notes, and code snippets without account friction.</p>
-      <a class="app-link-btn" href="https://quickpad.org/" target="_blank" rel="noopener">
-        <span>Launch Quick-Pad</span><span class="arrow">↗</span>
-      </a>
-    </div>
-
-    <!-- Local-Cast -->
-    <div class="app-card reveal">
-      <div class="app-card-top">
-        <div class="app-icon-wrap">📡</div>
-        <span class="app-tag app-tag-p2p">P2P Sharing</span>
-      </div>
-      <h3>Local-Cast</h3>
-      <p>Direct peer-to-peer file sharing and media casting across your local network. No cloud middlemen, zero tracking, and pure local speeds.</p>
-      <a class="app-link-btn" href="https://local-cast.org/" target="_blank" rel="noopener">
-        <span>Launch Local-Cast</span><span class="arrow">↗</span>
-      </a>
-    </div>
-
-    <!-- Hatty Focus -->
-    <div class="app-card reveal">
-      <div class="app-card-top">
-        <div class="app-icon-wrap">⏱️</div>
-        <span class="app-tag app-tag-prod">Deep Work</span>
-      </div>
-      <h3>Hatty Focus</h3>
-      <p>A distraction-free productivity timer and visual deep-work sanctuary designed to beat algorithm doomscrolling and keep you in flow.</p>
-      <a class="app-link-btn" href="https://hattyfocus.org/" target="_blank" rel="noopener">
-        <span>Launch Hatty Focus</span><span class="arrow">↗</span>
-      </a>
-    </div>
-
-    <!-- Hatty Gif Maker -->
-    <div class="app-card reveal">
-      <div class="app-card-top">
-        <div class="app-icon-wrap">🎞️</div>
-        <span class="app-tag app-tag-privacy">100% Private</span>
-      </div>
-      <h3>Hatty Gif Maker</h3>
-      <p>A fast, client-side GIF generator. Turn MP4, MOV, and WebM video clips into smooth GIFs entirely within your browser with zero server uploads.</p>
-      <a class="app-link-btn" href="https://hattygifmaker.org/" target="_blank" rel="noopener">
-        <span>Launch Gif Maker</span><span class="arrow">↗</span>
-      </a>
-    </div>
-
-    <!-- Hattys Universe -->
-    <div class="app-card reveal">
-      <div class="app-card-top">
-        <div class="app-icon-wrap">🌌</div>
-        <span class="app-tag">Portal</span>
-      </div>
-      <h3>Hattys Universe</h3>
-      <p>The central hub and interactive gateway connecting all decentralized experiments, creative projects, and multiverse portals.</p>
-      <a class="app-link-btn" href="https://hattyuniverse.org/" target="_blank" rel="noopener">
-        <span>Explore Universe</span><span class="arrow">↗</span>
-      </a>
-    </div>
-
-    <!-- Token-Tokens -->
-    <div class="app-card reveal">
-      <div class="app-card-top">
-        <div class="app-icon-wrap">📈</div>
-        <span class="app-tag app-tag-prod">Live Crypto Tracker</span>
-      </div>
-      <h3>Token-Tokens</h3>
-      <p>Real-time cryptocurrency intelligence hub featuring interactive charts, price alerts, Fear &amp; Greed index, and live tracking across 18,000+ tokens.</p>
-      <a class="app-link-btn" href="https://token-tokens.org/" target="_blank" rel="noopener">
-        <span>Launch Token-Tokens</span><span class="arrow">↗</span>
-      </a>
-    </div>
+<!-- NETWORK CARDS START -->
+    <article class="app-card" data-hatty-category="Learn">
+      <div class="app-card-top"><div class="app-icon-wrap" aria-hidden="true">📰</div><span class="app-tag">Learn</span></div>
+      <h3>Hatty’s News</h3><p>Follow crypto, world, and technology news, compare coverage, and check the charts.</p>
+      <a class="app-link-btn" href="https://hattynews.org/"><span>Open Hatty’s News</span><span class="arrow" aria-hidden="true">↗</span></a>
+    </article>
+    <article class="app-card" data-hatty-category="Learn">
+      <div class="app-card-top"><div class="app-icon-wrap" aria-hidden="true">📈</div><span class="app-tag">Learn</span></div>
+      <h3>Token-Tokens</h3><p>Explore crypto charts and practice with a simulated portfolio.</p>
+      <a class="app-link-btn" href="https://token-tokens.org/"><span>Open Token-Tokens</span><span class="arrow" aria-hidden="true">↗</span></a>
+    </article>
+    <article class="app-card" data-hatty-category="Create">
+      <div class="app-card-top"><div class="app-icon-wrap" aria-hidden="true">📷</div><span class="app-tag">Create</span></div>
+      <h3>Hatty Focus</h3><p>Edit photos, cut out backgrounds, and make thumbnails in your browser.</p>
+      <a class="app-link-btn" href="https://hattyfocus.org/"><span>Open Hatty Focus</span><span class="arrow" aria-hidden="true">↗</span></a>
+    </article>
+    <article class="app-card" data-hatty-category="Create">
+      <div class="app-card-top"><div class="app-icon-wrap" aria-hidden="true">🎞️</div><span class="app-tag">Create</span></div>
+      <h3>Hatty’s GIF Maker</h3><p>Turn a short clip or a set of images into a GIF.</p>
+      <a class="app-link-btn" href="https://hattygifmaker.org/"><span>Open Hatty’s GIF Maker</span><span class="arrow" aria-hidden="true">↗</span></a>
+    </article>
+    <article class="app-card" data-hatty-category="Share">
+      <div class="app-card-top"><div class="app-icon-wrap" aria-hidden="true">📝</div><span class="app-tag">Share</span></div>
+      <h3>Quick-Pad</h3><p>Write and collaborate in a browser scratchpad with Markdown support.</p>
+      <a class="app-link-btn" href="https://quickpad.org/"><span>Open Quick-Pad</span><span class="arrow" aria-hidden="true">↗</span></a>
+    </article>
+    <article class="app-card" data-hatty-category="Share">
+      <div class="app-card-top"><div class="app-icon-wrap" aria-hidden="true">📡</div><span class="app-tag">Share</span></div>
+      <h3>Local-Cast</h3><p>Send or receive files between devices using a room code or link.</p>
+      <a class="app-link-btn" href="https://local-cast.org/"><span>Open Local-Cast</span><span class="arrow" aria-hidden="true">↗</span></a>
+    </article>
+    <article class="app-card" data-hatty-category="Explore">
+      <div class="app-card-top"><div class="app-icon-wrap" aria-hidden="true">🌌</div><span class="app-tag">Explore</span></div>
+      <h3>Hatty’s Universe</h3><p>Fly through the HattyHats galaxy and discover projects along the way.</p>
+      <a class="app-link-btn" href="https://hattyuniverse.org/"><span>Open Hatty’s Universe</span><span class="arrow" aria-hidden="true">↗</span></a>
+    </article>
+<!-- NETWORK CARDS END -->
+  </div>
+  <div class="hatty-workflows">
+    <section id="cardano-walkthrough" class="hatty-workflow">
+      <h3>Follow a Cardano story</h3>
+      <ol>
+        <li><a href="https://hattynews.org/?mode=crypto&amp;coin=ADA">Find a Cardano headline in Hatty’s News.</a></li>
+        <li><a href="https://token-tokens.org/?coin=cardano&amp;tab=chart">Open the ADA chart.</a> Compare the article date with the chart; a price move doesn’t prove a headline caused it.</li>
+        <li><a href="https://www.publish0x.com/beginning-crypto/the-slow-nerdy-world-changing-blockchain-that-might-actually-xzrqxdg">Read Hatty’s Cardano explainer.</a></li>
+      </ol>
+    </section>
+    <section id="creator-walkthrough" class="hatty-workflow">
+      <h3>Make a GIF and matching thumbnail</h3>
+      <ol>
+        <li><a href="https://hattygifmaker.org/">Open GIF Maker.</a> Pick a short clip, trim it to the moment you want, and export.</li>
+        <li><a href="https://hattyfocus.org/">Open Hatty Focus.</a> Choose a still from that clip, crop it to fit your post, and add the same short title.</li>
+        <li>Want feedback? <a href="https://local-cast.org/">Send the exported files with Local-Cast</a> or <a href="https://quickpad.org/">draft a caption in Quick-Pad</a>. Choose what to import or share yourself.</li>
+      </ol>
+    </section>
   </div>
 </div>
 </div>
@@ -2745,89 +2724,8 @@ mark.search-highlight {
 <div class="donate-inner reveal">
 <span class="section-label">Support Independent Content</span>
 <h2 class="section-title" style="border:none;text-align:center;margin-bottom:20px;">Support the Work</h2>
-<p>If you find value in the research, videos, and articles, and want to support independent content creation directly, you can send a tip via Cash App or buy me a coffee. Every contribution helps keep this content free rather than behind a paywall.</p>
-<span class="donate-tag">$hattyhatss</span>
-<small class="donate-small">Copy the tag above, open your Cash App, and choose any amount you're comfortable with.</small>
-<br>
-<div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:5px;">
-<a class="donate-btn" href="https://cash.app/$hattyhatss" target="_blank" rel="noopener">Open Cash App</a>
-<a class="donate-btn" style="background:linear-gradient(180deg,#ffdd00,#ffb700);color:#111;text-shadow:none;box-shadow:0 4px 14px rgba(255,200,0,0.2);" href="https://buymeacoffee.com/hatty" target="_blank" rel="noopener">Buy Me a Coffee</a>
-</div>
-
-<div class="crypto-tip-box">
-  <div class="crypto-tip-heading">
-    <div class="crypto-tip-title">
-      <span>🪙</span>
-      <span>Web3 & Crypto Tip Jar</span>
-    </div>
-    <span class="crypto-tip-badge">Instant 1-Click Copy</span>
-  </div>
-  <p style="font-size:.84rem; color:var(--muted); line-height:1.6; margin-bottom:20px;">
-    Prefer on-chain support? Send directly to any of the addresses below across major blockchains. Click any address to instantly copy it.
-  </p>
-  <div class="crypto-grid">
-    <!-- BITCOIN LIGHTNING -->
-    <div class="crypto-card">
-      <div class="crypto-card-top">
-        <div class="coin-icon-bubble icon-btc" style="background:linear-gradient(135deg,#f7931a,#ffb700);box-shadow:0 0 12px rgba(247,147,26,0.35);">⚡</div>
-        <div class="coin-meta">
-          <div class="coin-name">Bitcoin (Lightning)</div>
-          <span class="coin-net">Lightning Address / ZBD (Instant & Free)</span>
-        </div>
-      </div>
-      <div class="crypto-addr-box">
-        <code id="addr-btc">HattyHats@zbd.gg</code>
-        <button class="btn-copy-addr" onclick="copyCrypto('addr-btc', this)">Copy</button>
-      </div>
-    </div>
-
-    <!-- ETHEREUM -->
-    <div class="crypto-card">
-      <div class="crypto-card-top">
-        <div class="coin-icon-bubble icon-eth">Ξ</div>
-        <div class="coin-meta">
-          <div class="coin-name">Ethereum / EVM</div>
-          <span class="coin-net">ETH, USDT, USDC (Arbitrum / Base)</span>
-        </div>
-      </div>
-      <div class="crypto-addr-box">
-        <code id="addr-eth">0x583C7b25ddDF3f205cF31FF76CC608Cc5F206B46</code>
-        <button class="btn-copy-addr" onclick="copyCrypto('addr-eth', this)">Copy</button>
-      </div>
-    </div>
-
-    <!-- SOLANA -->
-    <div class="crypto-card">
-      <div class="crypto-card-top">
-        <div class="coin-icon-bubble icon-sol">◎</div>
-        <div class="coin-meta">
-          <div class="coin-name">Solana</div>
-          <span class="coin-net">SOL / SPL Tokens</span>
-        </div>
-      </div>
-      <div class="crypto-addr-box">
-        <code id="addr-sol">DWFaMQKVD7iixc9X7pk5tYmZhuHmefwBvPEw78M4A2dS</code>
-        <button class="btn-copy-addr" onclick="copyCrypto('addr-sol', this)">Copy</button>
-      </div>
-    </div>
-
-    <!-- CARDANO -->
-    <div class="crypto-card">
-      <div class="crypto-card-top">
-        <div class="coin-icon-bubble icon-ada">₳</div>
-        <div class="coin-meta">
-          <div class="coin-name">Cardano</div>
-          <span class="coin-net">ADA Handle / Cardano</span>
-        </div>
-      </div>
-      <div class="crypto-addr-box">
-        <code id="addr-ada">$hattyhats</code>
-        <button class="btn-copy-addr" onclick="copyCrypto('addr-ada', this)">Copy</button>
-      </div>
-    </div>
-  </div>
-</div>
-
+<p>If you’d like to support the articles, videos, and tools I build, you can donate through PayPal. Thanks for helping keep this work free.</p>
+<a class="donate-btn" href="https://www.paypal.com/donate/?hosted_button_id=K5LUHM8VEKV7L" target="_blank" rel="noopener noreferrer">Donate with PayPal</a>
 </div>
 </section>
 
