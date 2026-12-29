@@ -1324,8 +1324,8 @@ mark.search-highlight {
 }
 
 </style>
-<link rel="stylesheet" href="./hatty-ecosystem.css">
-<script defer src="./hatty-ecosystem.js"></script>
+<link rel="stylesheet" href="./hatty-ecosystem.css?v=9">
+<script defer src="./hatty-ecosystem.js?v=9"></script>
 </head>
 <body>
 <div id="readingProgress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Reading progress"></div>
@@ -1368,7 +1368,7 @@ mark.search-highlight {
 <nav aria-label="Main navigation">
 <a href="#articles" class="nav-btn">Articles</a>
 <a href="https://www.youtube.com/@hattyhats0" target="_blank" rel="noopener" class="nav-btn">Videos</a>
-<a href="#ecosystem" class="nav-btn">Apps &amp; Tools</a>
+<a href="#start-here" class="nav-btn">Apps &amp; Tools</a>
 <a href="#about" class="nav-btn">About</a>
 <a href="#donate" class="nav-btn">Donate</a>
 <a href="mailto:hattyhatss@yahoo.com" class="nav-btn">Contact</a>
@@ -1377,13 +1377,15 @@ mark.search-highlight {
 <div class="music-bars"><span></span><span></span><span></span></div>
 </button>
 <div class="nav-dropdown" id="navDropdown">
-<span class="nav-dropdown-toggle" id="navDropdownToggle" role="button" tabindex="0" aria-haspopup="true" aria-expanded="false">Sites</span>
-<div class="nav-dropdown-menu" role="menu">
+<span class="nav-dropdown-toggle" id="navDropdownToggle" role="button" tabindex="0" aria-controls="sites-menu" aria-expanded="false">Sites</span>
+<div class="nav-dropdown-menu" id="sites-menu">
 <div class="mobile-nav-group">
 <span class="mobile-nav-label">Navigation</span>
 <a href="#articles">Articles</a>
 <a href="https://www.youtube.com/@hattyhats0" target="_blank" rel="noopener">Videos ↗</a>
-<a href="#ecosystem">Apps &amp; Tools</a>
+<a href="#start-here">Apps &amp; Tools</a>
+<a href="#learning-paths">Learning paths</a>
+<a href="#project-updates">What's new</a>
 <a href="#about">About</a>
 <a href="#donate">Donate</a>
 <a href="mailto:hattyhatss@yahoo.com">Contact</a>
@@ -1397,6 +1399,7 @@ mark.search-highlight {
 <a href="https://quickpad.org/" target="_blank" rel="noopener">Quick-Pad</a>
 <a href="https://local-cast.org/" target="_blank" rel="noopener">Local-Cast</a>
 <a href="https://hattyuniverse.org/" target="_blank" rel="noopener">Hatty’s Universe</a>
+<a href="https://hattyhats.github.io/Hatty-s-Cyber-Threat/" target="_blank" rel="noopener">Hatty's Cyber Threat</a>
 <!-- NETWORK MENU END -->
 </div>
 </div>
@@ -1427,7 +1430,7 @@ mark.search-highlight {
         <span>AFFIZY NETWORK</span>
         <span class="affizy-skyscraper-zone">ZONE 1149 (160&times;600)</span>
       </span>
-      <span class="affizy-pending-badge">PENDING REVIEW</span>
+      <span class="affizy-pending-badge">WAITING FOR AD</span>
     </div>
   </div>
 </div>
@@ -1443,7 +1446,7 @@ mark.search-highlight {
         <span>AFFIZY NETWORK</span>
         <span class="affizy-skyscraper-zone">ZONE 1150 (300&times;600)</span>
       </span>
-      <span class="affizy-pending-badge">PENDING REVIEW</span>
+      <span class="affizy-pending-badge">WAITING FOR AD</span>
     </div>
   </div>
 </div>
@@ -1463,6 +1466,7 @@ mark.search-highlight {
 <!-- PHASE 3 -->
 <p class="hero-body" id="heroBody">Educational articles and video breakdowns on blockchain technology, artificial intelligence, digital privacy, and personal finance. Written for real people, not institutions.</p>
 
+<div class="hero-jump"><span>Welcome to the Hatty Network</span><div><a href="#start-here">Explore tools</a><a href="#learning-paths">Start learning</a><a href="#project-updates">What's new</a></div></div>
 <div class="hero-scroll-hint" id="scrollHint">
 <div class="scroll-line"></div>
 <span>Scroll</span>
@@ -1523,12 +1527,24 @@ mark.search-highlight {
         <span class="affizy-pulse-dot"></span>
         <span>AFFIZY NETWORK &bull; ZONE 1017 (728x90)</span>
       </span>
-      <span class="affizy-pending-badge">PENDING REVIEW</span>
+      <span class="affizy-pending-badge">WAITING FOR AD</span>
     </div>
   </div>
 </div>
 
 <!-- ARTICLES -->
+<section class="hub-front" id="start-here" aria-labelledby="hub-heading"><div class="hub-heading-row"><div><span class="section-label">YOUR HATTY NETWORK</span><h2 id="hub-heading">What would you like to do?</h2><p>Eight browser tools. One place to discover them. Built by HattyHats.</p></div><a class="hub-secondary" href="#ecosystem">Explore all tools &rarr;</a></div><div class="hub-quick-grid"><a class="hub-tool" href="https://hattynews.org/"><span class="hub-tool-icon" aria-hidden="true">NEWS</span><span><strong>Read the news</strong><small>Hatty’s News</small></span><span class="hub-arrow" aria-hidden="true">&rarr;</span></a>
+<a class="hub-tool" href="https://token-tokens.org/"><span class="hub-tool-icon" aria-hidden="true">MARKET</span><span><strong>Explore markets</strong><small>Token-Tokens</small></span><span class="hub-arrow" aria-hidden="true">&rarr;</span></a>
+<a class="hub-tool" href="https://hattyfocus.org/"><span class="hub-tool-icon" aria-hidden="true">PHOTO</span><span><strong>Edit a photo</strong><small>Hatty Focus</small></span><span class="hub-arrow" aria-hidden="true">&rarr;</span></a>
+<a class="hub-tool" href="https://hattygifmaker.org/"><span class="hub-tool-icon" aria-hidden="true">GIF</span><span><strong>Create a GIF</strong><small>Hatty’s GIF Maker</small></span><span class="hub-arrow" aria-hidden="true">&rarr;</span></a>
+<a class="hub-tool" href="https://quickpad.org/"><span class="hub-tool-icon" aria-hidden="true">NOTES</span><span><strong>Write a note</strong><small>Quick-Pad</small></span><span class="hub-arrow" aria-hidden="true">&rarr;</span></a>
+<a class="hub-tool" href="https://local-cast.org/"><span class="hub-tool-icon" aria-hidden="true">SHARE</span><span><strong>Send files</strong><small>Local-Cast</small></span><span class="hub-arrow" aria-hidden="true">&rarr;</span></a>
+<a class="hub-tool" href="https://hattyuniverse.org/"><span class="hub-tool-icon" aria-hidden="true">SPACE</span><span><strong>Explore space</strong><small>Hatty’s Universe</small></span><span class="hub-arrow" aria-hidden="true">&rarr;</span></a>
+<a class="hub-tool" href="https://hattyhats.github.io/Hatty-s-Cyber-Threat/"><span class="hub-tool-icon" aria-hidden="true">CYBER</span><span><strong>Track cyber reports</strong><small>Hatty's Cyber Threat</small></span><span class="hub-arrow" aria-hidden="true">&rarr;</span></a></div><div class="hub-lower"><section class="hub-panel" id="learning-paths" aria-labelledby="learning-heading"><div class="hub-panel-head"><span class="section-label">LEARN AT YOUR PACE</span><h3 id="learning-heading">Learning paths</h3><p>Start with three hand-picked readings, then try a practical tool.</p></div><details class="hub-path"><summary><span class="hub-path-number">01</span><span><strong>Crypto &amp; Web3</strong><small>Understand money and decentralized systems.</small></span><span class="hub-plus" aria-hidden="true">+</span></summary><div class="hub-path-body"><ol><li><a href="https://www.publish0x.com/beginning-crypto/stablecoins-are-quietly-beating-traditional-banking-xwrovwz" target="_blank" rel="noopener">Stablecoins Are Quietly Beating Traditional Banking</a></li><li><a href="https://www.publish0x.com/beginning-crypto/jpmorgan-s-ethereum-token-and-the-new-regulation-crypto-xrpjqng" target="_blank" rel="noopener">JPMorgan’s Ethereum Token and the New Regulation Crypto</a></li><li><a href="https://www.publish0x.com/ai-and-the-future/the-decentralized-web-was-never-meant-for-us-xqvypmw" target="_blank" rel="noopener">The Decentralized Web Was Never Meant for Us</a></li></ol><a class="hub-practice" href="https://token-tokens.org/">Practice with a simulated portfolio &rarr;</a></div></details>
+<details class="hub-path"><summary><span class="hub-path-number">02</span><span><strong>AI</strong><small>Understand AI reliability, incentives and everyday use.</small></span><span class="hub-plus" aria-hidden="true">+</span></summary><div class="hub-path-body"><ol><li><a href="https://www.publish0x.com/ai-and-the-future/ai-hallucinations-and-the-collapse-of-empirical-trust-xlenedr" target="_blank" rel="noopener">AI Hallucinations and the Collapse of Empirical Trust</a></li><li><a href="https://www.publish0x.com/hattys-news/did-you-pick-what-you-bought-today-or-did-an-algorithm-xlevmyo" target="_blank" rel="noopener">Did You Pick What You Bought Today, or Did an Algorithm?</a></li><li><a href="https://www.publish0x.com/ai-and-the-future/your-phone-is-now-a-supercomputer-xmgwvwy" target="_blank" rel="noopener">Your Phone is Now a Supercomputer</a></li></ol><a class="hub-practice" href="https://hattynews.org/">Explore AI &amp; Tech coverage &rarr;</a></div></details>
+<details class="hub-path"><summary><span class="hub-path-number">03</span><span><strong>Digital privacy</strong><small>Learn why your data matters and practical ways to keep control.</small></span><span class="hub-plus" aria-hidden="true">+</span></summary><div class="hub-path-body"><ol><li><a href="https://www.publish0x.com/ai-and-the-future/your-digital-footprint-is-worth-more-than-gold-xlevkwv" target="_blank" rel="noopener">Your Digital Footprint is Worth More Than Gold</a></li><li><a href="https://www.publish0x.com/ai-and-the-future/prove-everything-reveal-nothing-xwrondl" target="_blank" rel="noopener">Prove Everything, Reveal Nothing</a></li><li><a href="https://www.publish0x.com/ai-and-the-future/the-rise-of-in-browser-client-side-apps-xnjpqrx" target="_blank" rel="noopener">The Rise of In-Browser Client-Side Apps</a></li></ol><a class="hub-practice" href="./labs/photo-metadata.html">Try the local JPEG Privacy Lab &rarr;</a></div></details>
+<details class="hub-path"><summary><span class="hub-path-number">04</span><span><strong>Cybersecurity</strong><small>Recognize risks and build safer habits.</small></span><span class="hub-plus" aria-hidden="true">+</span></summary><div class="hub-path-body"><ol><li><a href="https://www.publish0x.com/ai-and-the-future/why-every-family-needs-an-offline-safe-word-today-xqvzngg" target="_blank" rel="noopener">Why Every Family Needs an Offline Safe Word Today</a></li><li><a href="https://www.publish0x.com/hattys-news/why-you-need-an-open-source-hardware-key-xywdylq" target="_blank" rel="noopener">Why You Need an Open-Source Hardware Key</a></li><li><a href="https://www.publish0x.com/life-is-love/decentralized-communication-yes-please-xwrkerx" target="_blank" rel="noopener">Decentralized Communication? Yes Please</a></li></ol><a class="hub-practice" href="https://hattyhats.github.io/Hatty-s-Cyber-Threat/">Explore reported cyber incidents &rarr;</a></div></details></section><section class="hub-panel" id="project-updates" aria-labelledby="updates-heading"><div class="hub-panel-head"><span class="section-label">FROM THE WORKBENCH</span><h3 id="updates-heading">What's new</h3><p>Recent releases from across the network.</p></div><ul class="hub-update-list"><li><time datetime="2026-12-28">Dec 28, 2026</time><a href="https://hattyhats.github.io/Hatty-s-Cyber-Threat/">Cyber Threat v2.1 &rarr;</a><p>Global Observatory, source-linked intelligence briefs and 10 public reporting sources.</p></li><li><time datetime="2026-12-28">Dec 28, 2026</time><a href="https://hattygifmaker.org/">GIF Maker v3.82 &rarr;</a><p>Corrected ad integrations while preserving the complete creation studio.</p></li><li><time datetime="2026-12-24">Dec 24, 2026</time><a href="https://quickpad.org/">Quick-Pad v5.2 &rarr;</a><p>Privacy and editing refinements for the zero-knowledge notebook.</p></li><li><time datetime="2026-12-23">Dec 23, 2026</time><a href="https://local-cast.org/">Local-Cast &rarr;</a><p>Improved transfer workspace, setup guidance and mobile layout.</p></li></ul></section></div></section>
+
 <div class="section-container" id="articles">
 <span class="section-label">Knowledge Base</span>
 <div class="section-title-row">
@@ -1546,11 +1562,11 @@ mark.search-highlight {
       <input type="text" id="articleSearch" placeholder="Search 60 articles by title, topic, or keyword..." aria-label="Search articles">
       <button class="search-clear-btn" id="searchClearBtn" aria-label="Clear search">✕</button>
     </div>
-    <div class="articles-count-badge" id="articlesCountBadge">
-      Showing <strong>60</strong> of <strong>60</strong> articles
+    <div class="articles-count-badge" id="articlesCountBadge" role="status">
+      Showing <strong>9</strong> of <strong>60</strong> articles
     </div>
   </div>
-  <div class="category-pills" id="categoryPills" role="tablist" aria-label="Article categories">
+  <div class="category-pills" id="categoryPills" role="group" aria-label="Article categories">
     <button class="cat-pill active" data-cat="all">All (60)</button>
     <button class="cat-pill" data-cat="ai">AI</button>
     <button class="cat-pill" data-cat="privacy">Privacy</button>
@@ -2635,7 +2651,7 @@ mark.search-highlight {
         <span class="affizy-pulse-dot"></span>
         <span>AFFIZY NETWORK &bull; ZONE 1018 (728x90)</span>
       </span>
-      <span class="affizy-pending-badge">PENDING REVIEW</span>
+      <span class="affizy-pending-badge">WAITING FOR AD</span>
     </div>
   </div>
 </div>
@@ -2651,6 +2667,7 @@ mark.search-highlight {
     <a class="hatty-journey" href="#creator-walkthrough"><strong>Make a GIF and thumbnail</strong><span>Turn a short clip and a still into a matching pair.</span></a>
     <a class="hatty-journey" href="./labs/photo-metadata.html"><strong>Try the Privacy Lab</strong><span>See what a JPEG can carry, then make a cleaner copy.</span></a>
   </div>
+  <label class="hub-directory-search" for="hatty-tool-search">Find a tool <input type="search" id="hatty-tool-search" placeholder="Search tools, tags or features"></label>
   <div class="hatty-network-filter" role="group" aria-label="Filter tools by activity" hidden>
     <button type="button" data-hatty-filter="All" aria-pressed="true">All</button>
     <button type="button" data-hatty-filter="Learn" aria-pressed="false">Learn</button>
@@ -2658,7 +2675,7 @@ mark.search-highlight {
     <button type="button" data-hatty-filter="Share" aria-pressed="false">Share</button>
     <button type="button" data-hatty-filter="Explore" aria-pressed="false">Explore</button>
   </div>
-  <p id="hatty-network-count" class="hatty-network-count" role="status">7 tools shown</p>
+  <p id="hatty-network-count" class="hatty-network-count" role="status">8 tools shown</p>
   <div class="ecosystem-grid">
 <!-- NETWORK CARDS START -->
     <article class="app-card" data-hatty-category="Learn">
@@ -2696,6 +2713,7 @@ mark.search-highlight {
       <h3>Hatty’s Universe</h3><p>Fly through the HattyHats galaxy and discover projects along the way.</p>
       <a class="app-link-btn" href="https://hattyuniverse.org/"><span>Open Hatty’s Universe</span><span class="arrow" aria-hidden="true">↗</span></a>
     </article>
+<article class="app-card" data-hatty-category="Learn"><div class="app-card-top"><div class="app-icon-wrap" aria-hidden="true">🛡️</div><span class="app-tag">Learn</span></div><h3>Hatty's Cyber Threat</h3><p>Explore source-linked public cyber incident reports and unverified claims on an interactive globe.</p><a class="app-link-btn" href="https://hattyhats.github.io/Hatty-s-Cyber-Threat/"><span>Open Cyber Threat</span><span class="arrow" aria-hidden="true">&rarr;</span></a></article>
 <!-- NETWORK CARDS END -->
   </div>
   <div class="hatty-workflows">
@@ -2789,39 +2807,38 @@ var COINS=[{id:"bitcoin",sym:"BTC"},{id:"ethereum",sym:"ETH"},{id:"cardano",sym:
 {id:"dogecoin",sym:"DOGE"},{id:"polkadot",sym:"DOT"},{id:"avalanche-2",sym:"AVAX"},
 {id:"chainlink",sym:"LINK"}];
 function fmt(p){if(p>=1000)return p.toLocaleString('en-US',{maximumFractionDigits:0});if(p>=1)return p.toFixed(2);if(p>=.01)return p.toFixed(4);return p.toFixed(6);}
+var bar=document.getElementById('priceBar'),track=document.getElementById('priceTrack'),busy=false,last=null;
+function validate(data){return COINS.map(function(c){var d=data[c.id];return d&&Number.isFinite(d.usd)&&d.usd>=0?{sym:c.sym,usd:d.usd,change:Number.isFinite(d.usd_24h_change)?d.usd_24h_change:null}:null;}).filter(Boolean);}
+function render(rows,stamp,stale){
+  if(!track||!bar)return;
+  track.replaceChildren();
+  var status=document.createElement('span');status.className='price-item price-source';status.textContent=rows.length?(stale?'Last available · ':'CoinGecko · ')+new Date(stamp).toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'}):'Market quotes unavailable';
+  track.append(status);
+  rows.forEach(function(d){var row=document.createElement('span');row.className='price-item';
+    var sym=document.createElement('span');sym.className='price-symbol';sym.textContent=d.sym;
+    var price=document.createElement('span');price.className='price-val';price.textContent='$'+fmt(d.usd);
+    var change=document.createElement('span');change.className='price-change'+(d.change===null?'':d.change>=0?' up':' down');change.textContent=d.change===null?'—':(d.change>=0?'+':'')+d.change.toFixed(2)+'%';
+    row.append(sym,price,change);track.append(row);
+  });
+  if(rows.length) Array.from(track.children).forEach(function(n){var copy=n.cloneNode(true);copy.setAttribute('aria-hidden','true');track.append(copy);});
+  track.style.animation=rows.length?'':'none';
+  bar.style.display='';window.dispatchEvent(new Event('resize'));
+}
+try {var cache=JSON.parse(localStorage.getItem('hatty_price_data_v2')||'null');if(cache&&Number.isFinite(cache.at)&&cache.at<=Date.now()&&Date.now()-cache.at<86400000){var rows=validate(cache.data);if(rows.length){last=cache;render(rows,cache.at,true);}}}catch(_){}
 async function load(){
-var track=document.getElementById('priceTrack');
-if(!track)return;
-try {
-  var cached = localStorage.getItem('hatty_price_html');
-  if(cached && !track.dataset.loaded){
-    track.innerHTML = cached;
-  }
-} catch(e){}
-try{
-var ids=COINS.map(function(c){return c.id;}).join(',');
-var res=await fetch("https://api.coingecko.com/api/v3/simple/price?ids="+ids+"&vs_currencies=usd&include_24hr_change=true");
-if(!res.ok)throw new Error("err");
-var data=await res.json();
-var html=COINS.map(function(c){
-var d=data[c.id];
-if(!d)return"";
-var ch=d.usd_24h_change||0;
-return '<span class="price-item"><span class="price-symbol">'+c.sym+'</span> <span class="price-val">$'+fmt(d.usd)+'</span> <span class="price-change '+(ch>=0?'up':'down')+'">'+(ch>=0?'▲':'▼')+ch.toFixed(2)+'%</span></span>';
-}).join('');
-if(!html)throw new Error("no data");
-track.innerHTML=html+html;
-track.dataset.loaded = '1';
-try { localStorage.setItem('hatty_price_html', html+html); } catch(e){}
-}catch(e){
-var bar=document.getElementById('priceBar');
-if(bar && (!track.innerHTML || track.querySelector('.price-loading'))){
-  bar.style.display='none';
+  if(busy||document.hidden)return;busy=true;var controller=new AbortController(),timer=setTimeout(function(){controller.abort();},12000);
+  try{
+    var ids=COINS.map(function(c){return c.id;}).join(',');
+    var res=await fetch("https://api.coingecko.com/api/v3/simple/price?ids="+ids+"&vs_currencies=usd&include_24hr_change=true",{signal:controller.signal,cache:'no-store'});
+    if(!res.ok)throw Error('Quote unavailable');
+    var data=await res.json(), rows=validate(data);
+    if(!rows.length)throw Error('No valid quotes');
+    last={data:data,at:Date.now()};render(rows,last.at,false);
+    try{localStorage.setItem('hatty_price_data_v2',JSON.stringify(last));}catch(_){}
+  }catch(_){if(last&&Date.now()-last.at<86400000)render(validate(last.data),last.at,true);else render([],0,true);}
+  finally{clearTimeout(timer);busy=false;}
 }
-}
-}
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',load);else load();
-setInterval(load,60000);
+load();setInterval(load,60000);document.addEventListener('visibilitychange',function(){if(!document.hidden)load();});
 })();
 
 /* MATRIX RAIN */
@@ -2829,6 +2846,7 @@ setInterval(load,60000);
 var canvas=document.getElementById('matrixRain');
 if(!canvas)return;
 var ctx=canvas.getContext('2d');
+if(!ctx || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 var CHARS="0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 var cols,drops,fontSize;
 function resize(){
@@ -2905,7 +2923,7 @@ heroBody.style.pointerEvents=bIn>0.1?'auto':'none';
 (function(){
 var grid=document.getElementById('sceneGrid');
 var phase1=document.getElementById('phase1');
-if(!phase1)return;
+if(!phase1 || matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 var tx=0,ox=0;
 phase1.addEventListener('mousemove',function(e){
 var rect=phase1.getBoundingClientRect();
@@ -2952,6 +2970,7 @@ toggle.addEventListener('keydown',function(e){
 if(e.key==='Enter'||e.key===' '){e.preventDefault();dd.classList.contains('open')?close():open();}
 });
 document.addEventListener('click',function(){close();});
+ dd.addEventListener("keydown",function(e){if(e.key==="Escape"){close();toggle.focus();}});
 dd.addEventListener('click',function(e){
   if(e.target.closest('a')) close();
   else e.stopPropagation();
@@ -2982,7 +3001,7 @@ dd.addEventListener('click',function(e){
 /* PHOTOREALISTIC 3D WEBGL UNIVERSE ENGINE (REAL NASA TEXTURES + ATMOSPHERIC SHADERS) */
 (function(){
   var canvas = document.getElementById('splashCodeSpace');
-  if(!canvas || typeof THREE === 'undefined') return;
+  if(!canvas || typeof THREE === 'undefined' || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   try {
     if(sessionStorage.getItem('hatty_splash_seen') === '1') return;
@@ -3424,14 +3443,14 @@ if(splash){
 }
 };
 
-if(hasSeenSplash && splash){
+if((hasSeenSplash || location.hash.length>1) && splash){
   splash.classList.add('hidden');
   splash.style.display='none';
   document.body.style.overflow='';
 } else {
   document.body.style.overflow='hidden';
   if(splash) splash.addEventListener('click', window.enterSite);
-  setTimeout(window.enterSite,4200);
+  setTimeout(window.enterSite,matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 4200);
   window.addEventListener("keydown",function(e){if(e.code==="Space"||e.code==="Enter"||e.code==="Escape")window.enterSite();},{once:true});
   window.addEventListener("wheel",function(){window.enterSite();},{once:true,passive:true});
 }
@@ -3512,20 +3531,19 @@ window.copyCrypto = function(id, btn){
   var PAGE_SIZE = 9;
   var visibleLimit = PAGE_SIZE;
 
-  function highlightText(el, q){
-    if(!el) return;
-    var orig = el.getAttribute('data-orig-text');
-    if(!orig){
-      orig = el.textContent;
-      el.setAttribute('data-orig-text', orig);
+  function highlightText(el,q){
+    if(!el)return;
+    var orig=el.dataset.origText;
+    if(orig===undefined){orig=el.textContent;el.dataset.origText=orig;}
+    el.replaceChildren();
+    if(!q){el.textContent=orig;return;}
+    var lower=orig.toLowerCase(),last=0,index;
+    while((index=lower.indexOf(q,last))!==-1){
+      el.append(document.createTextNode(orig.slice(last,index)));
+      var mark=document.createElement('mark');mark.className='search-highlight';mark.textContent=orig.slice(index,index+q.length);el.append(mark);
+      last=index+q.length;
     }
-    if(!q){
-      el.textContent = orig;
-      return;
-    }
-    var safeQ = q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    var reg = new RegExp('(' + safeQ + ')', 'gi');
-    el.innerHTML = orig.replace(reg, '<mark class="search-highlight">$1</mark>');
+    el.append(document.createTextNode(orig.slice(last)));
   }
 
   function applyHighlights(q){
@@ -3540,7 +3558,7 @@ window.copyCrypto = function(id, btn){
   function updateDisplay(){
     var filtered = cards.filter(function(card){
       var cardCat = (card.getAttribute('data-category') || '').toLowerCase();
-      var cardTitle = (card.getAttribute('data-title') || '').toLowerCase();
+      var cardTitle = (card.querySelector("h3")?.textContent || "").toLowerCase();
       var cardText = card.textContent.toLowerCase();
 
       var matchesCat = (currentCat === 'all') || (cardCat === currentCat);
@@ -3549,14 +3567,8 @@ window.copyCrypto = function(id, btn){
       return matchesCat && matchesSearch;
     });
 
-    // Update count badge
-    if(countBadge){
-      if(filtered.length === cards.length){
-        countBadge.innerHTML = 'Showing <strong>' + filtered.length + '</strong> articles';
-      } else {
-        countBadge.innerHTML = 'Showing <strong>' + filtered.length + '</strong> of <strong>' + cards.length + '</strong> articles';
-      }
-    }
+    pills.forEach(function(p){p.setAttribute('aria-pressed',String(p.dataset.cat===currentCat));});
+    if(countBadge) countBadge.textContent='Showing '+Math.min(visibleLimit,filtered.length)+' of '+filtered.length+' matching articles ('+cards.length+' total)';
 
     // Toggle No Articles state
     if(filtered.length === 0){
