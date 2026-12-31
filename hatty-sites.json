@@ -5,7 +5,13 @@
     "url": "https://earnwithhatty.com/",
     "category": "Learn",
     "icon": "✦",
-    "description": "Plain-English articles and videos on crypto, AI, and digital privacy."
+    "description": "Plain-English articles and videos on crypto, AI, and digital privacy.",
+    "release": {
+      "date": "2026-12-31",
+      "version": "Build 2026-12-31",
+      "summary": "Network Finder, connected workflows and faster, more resilient loading."
+    },
+    "keywords": "learn education articles videos hub network guides"
   },
   {
     "id": "news",
@@ -13,7 +19,13 @@
     "url": "https://hattynews.org/",
     "category": "Learn",
     "icon": "📰",
-    "description": "Follow crypto, world, and technology news, compare coverage, and check the charts."
+    "description": "Follow crypto, world, and technology news, compare coverage, and check the charts.",
+    "release": {
+      "date": "2026-12-30",
+      "version": "Build 3ab21381",
+      "summary": "Article reader, local voice choices, research backup, catch-up and coverage timelines."
+    },
+    "keywords": "read headlines daily brief audio listen world technology ai research notebook news"
   },
   {
     "id": "tokens",
@@ -21,7 +33,13 @@
     "url": "https://token-tokens.org/",
     "category": "Learn",
     "icon": "📈",
-    "description": "Explore crypto charts and practice with a simulated portfolio."
+    "description": "Explore crypto charts and practice with a simulated portfolio.",
+    "release": {
+      "date": "2026-12-30",
+      "version": "Build 842110581a",
+      "summary": "Chart-first phone layout, practice trade planner and reliable asset identity."
+    },
+    "keywords": "crypto chart candles indicators portfolio simulated practice trading bitcoin cardano solana technical analysis"
   },
   {
     "id": "focus",
@@ -29,7 +47,13 @@
     "url": "https://hattyfocus.org/",
     "category": "Create",
     "icon": "📷",
-    "description": "Edit photos, cut out backgrounds, and make thumbnails in your browser."
+    "description": "Edit photos, cut out backgrounds, and make thumbnails in your browser.",
+    "release": {
+      "date": "2026-12-30",
+      "version": "Build 2026-12-30.2",
+      "summary": "Cleaner photo studio, local background removal, undo and draft reliability."
+    },
+    "keywords": "edit photo image remove background cutout crop resize thumbnail picture filters"
   },
   {
     "id": "gif",
@@ -37,7 +61,13 @@
     "url": "https://hattygifmaker.org/",
     "category": "Create",
     "icon": "🎞️",
-    "description": "Turn a short clip or a set of images into a GIF."
+    "description": "Turn a short clip or a set of images into a GIF.",
+    "release": {
+      "date": "2026-12-30",
+      "version": "v3.87",
+      "summary": "Social Promo motion, balanced Simple and Pro layouts, and collapsible storyboard."
+    },
+    "keywords": "animate pictures images to gif video to gif convert animated emote motion magic caption export creator"
   },
   {
     "id": "quick",
@@ -45,7 +75,13 @@
     "url": "https://quickpad.org/",
     "category": "Share",
     "icon": "📝",
-    "description": "Write and collaborate in a browser scratchpad with Markdown support."
+    "description": "Write private notes, draw, or choose encrypted sync in a browser notebook.",
+    "release": {
+      "date": "2026-12-30",
+      "version": "v5.3",
+      "summary": "Private note controls, encrypted sync improvements and drawing thumbnails."
+    },
+    "keywords": "write notes zero knowledge private local sync encrypted markdown drawing whiteboard notebook"
   },
   {
     "id": "local",
@@ -53,7 +89,13 @@
     "url": "https://local-cast.org/",
     "category": "Share",
     "icon": "📡",
-    "description": "Send or receive files between devices using a room code or link."
+    "description": "Send or receive files between devices using a room code or link.",
+    "release": {
+      "date": "2026-12-30",
+      "version": "v4.2",
+      "summary": "Connection readiness, verified transfer receipts and room layout improvements."
+    },
+    "keywords": "send transfer receive share files peer to peer room code photos devices encrypted"
   },
   {
     "id": "universe",
@@ -61,7 +103,13 @@
     "url": "https://hattyuniverse.org/",
     "category": "Explore",
     "icon": "🌌",
-    "description": "Fly through the HattyHats galaxy and discover projects along the way."
+    "description": "Fly through the HattyHats galaxy and discover projects along the way.",
+    "release": {
+      "date": "2026-12-29",
+      "version": "v8.29",
+      "summary": "Living orbit, new stations and flybys, richer planetary exploration and reliability."
+    },
+    "keywords": "space game planets galaxy flying beacon science explore educational spaceship"
   },
   {
     "id": "cyber",
@@ -69,6 +117,12 @@
     "url": "https://hattyhats.github.io/Hatty-s-Cyber-Threat/",
     "category": "Learn",
     "icon": "🛡️",
-    "description": "Explore source-linked public cyber incident reports and unverified claims on an interactive globe."
+    "description": "Explore source-linked public cyber incident reports and unverified claims on an interactive globe.",
+    "release": {
+      "date": "2026-12-31",
+      "version": "v2.7",
+      "summary": "Investigation timelines, public regulator notices, and related Hatty’s News links."
+    },
+    "keywords": "hacks hacking cyber threats cybersecurity breaches ransomware tracking incidents globe reports investigate"
   }
 ]

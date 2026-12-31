@@ -77,3 +77,41 @@
 .hub-front .section-label{color:#e1ad59}
 @media(prefers-reduced-motion:reduce){.logo::before,.logo::after{display:none!important}}
 @media(max-height:480px){#phase1 .hat-img{max-height:50vh;width:auto;object-fit:contain}}
+/* Network Finder: compact by default, results only when requested. */
+.hub-finder[hidden],.hub-finder [hidden]{display:none!important}
+.hub-finder{margin:0 0 18px;padding:16px 18px;background:linear-gradient(135deg,#161426,#10101e);border:1px solid #41354d;border-radius:15px;min-width:0}
+.hub-finder-head{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:12px}
+.hub-finder-head h3{color:#fff;font-size:1.2rem;margin:5px 0}
+.hub-finder-head p{color:#b9bdd0;font-size:.85rem;line-height:1.4}
+.hub-finder-head>a{color:#eac885;font-size:.8rem;white-space:nowrap}
+.hub-sr-only{position:absolute;width:1px;height:1px;margin:-1px;clip:rect(0,0,0,0);overflow:hidden;white-space:nowrap}
+#hub-finder-form{display:flex;gap:8px;margin:0}
+#hub-finder-input{flex:1;min-width:0;width:100%;min-height:44px;background:#0d0d18;color:#fff;border:1px solid #59516e;border-radius:9px;padding:10px 12px;font:inherit;font-size:.88rem}
+.hub-finder button{font:inherit;cursor:pointer;color:#eee6f5;border:1px solid #534963;border-radius:8px;background:#1e1a30;min-height:36px;padding:6px 11px;font-size:.8rem}
+#hub-finder-form button{background:#eab044;border-color:#eab044;color:#201824;font-weight:700;min-height:44px}
+.hub-finder button:hover{border-color:#eab044}
+.hub-finder-chips,.hub-finder-controls{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.hub-finder-controls button[aria-pressed=true]{background:#d6c2ff;color:#21172d;font-weight:700}
+#hub-finder-count{color:#bfc1d6;font-size:.8rem;margin:10px 0}
+#hub-finder-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+#hub-finder-list a{display:block;background:#10101c;border:1px solid #35334d;border-radius:9px;padding:10px;text-decoration:none;min-width:0;overflow-wrap:anywhere}
+#hub-finder-list a:hover{border-color:#eab044}
+.hub-result-kind{display:block;color:#e6bb68;font:700 .68rem 'DM Mono',monospace;text-transform:uppercase}
+.hub-result-title{display:block;color:#f3edf8;font-size:.91rem;line-height:1.35;margin:4px 0}
+.hub-result-desc{display:block;color:#b8bbd0;font-size:.76rem;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub-more-results{margin-top:9px}
+.hub-finder :is(button,input,a):focus-visible,.hub-release-details summary:focus-visible{outline:2px solid #f0bc70;outline-offset:3px}
+.hub-release-details{border-top:1px solid #313148}
+.hub-release-details summary{cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:44px;color:#e7c78b;font-size:.85rem;font-weight:700;list-style:none}
+.hub-release-details summary::-webkit-details-marker{display:none}
+.hub-release-details[open] summary span{transform:rotate(45deg)}
+.hub-path{scroll-margin-top:20px}
+@media(max-width:640px){.hub-finder{padding:12px}.hub-finder-head{align-items:flex-start;flex-direction:column;gap:4px}#hub-finder-list{grid-template-columns:1fr}.hub-finder button{min-height:40px}}
+@media(prefers-reduced-motion:reduce){.hub-finder *,.hub-release-details *{transition:none!important}}
+.hub-update-notice{position:fixed;z-index:9999;inset:auto 16px 16px auto;max-width:min(420px,calc(100vw - 32px));padding:12px 14px;background:#1a1728;color:#fff;border:1px solid #b08647;border-radius:12px;box-shadow:0 8px 30px #0009;display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:.85rem}
+.hub-update-notice p{flex:1 1 180px;margin:0}
+.hub-update-notice button{background:#252034;color:#eee;border:1px solid #6d607a;border-radius:7px;padding:8px;font:inherit;min-height:40px}
+.hub-update-notice button:first-of-type{background:#eab044;color:#211824;border-color:#eab044;font-weight:700}
+.hub-update-notice button:focus-visible{outline:2px solid #ffd18a;outline-offset:2px}
+/* Keep direct navigation, finder results and walkthrough headings below the sticky chrome. */
+#start-here,#network-finder,#learning-paths,#project-updates,#ecosystem,.hub-path,.hatty-workflow{scroll-margin-top:calc(var(--top-chrome-h,92px) + 12px)}

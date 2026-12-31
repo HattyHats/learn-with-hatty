@@ -1,0 +1,27 @@
+/* Affizy owns creative sizing. Constrain only the two horizontal site slots,
+   with local scrolling if a fixed-width creative exceeds that footprint. */
+@media (max-width: 780px) {
+  .ad-banner-wrap > :is(#affizy-card-top, #affizy-card-bottom) {
+    min-inline-size: 0;
+    max-inline-size: 100%;
+  }
+
+  .ad-banner-wrap > :is(#affizy-card-top, #affizy-card-bottom).has-ad {
+    align-items: flex-start;
+    overflow: auto;
+    overscroll-behavior-inline: contain;
+  }
+
+  .ad-banner-wrap > :is(#affizy-card-top, #affizy-card-bottom).has-ad > .affizy-ad {
+    /* Let the vendor measure the actual available width. Its inline clipping
+       would otherwise swallow any fixed-size creative's overflow. */
+    inline-size: 100%;
+    max-inline-size: 100%;
+    overflow: visible !important;
+  }
+
+  .ad-banner-wrap > :is(#affizy-card-top, #affizy-card-bottom):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+}
